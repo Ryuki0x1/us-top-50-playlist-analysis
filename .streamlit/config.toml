@@ -1,0 +1,94 @@
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+font = "sans-serif"
+headingFont = "serif"
+codeFont = "monospace"
+baseFontSize = 14
+baseRadius = "6px"
+buttonRadius = "6px"
+showSidebarBorder = true
+showWidgetBorder = true
+metricValueFontSize = "1.65rem"
+metricValueFontWeight = 600
+headingFontSizes = ["1.9rem", "1.35rem", "1.1rem", "1rem", "0.9rem", "0.85rem"]
+
+# Colorblind-safe editorial chart palette (max 7 series)
+chartCategoricalColors = [
+  "#0F5C6E", # Signal Teal (primary)
+  "#C2410C", # Vermilion
+  "#335285", # Indigo Slate
+  "#92400E", # Ochre Amber
+  "#265E40", # Moss Green
+  "#7C3F58", # Muted Plum
+  "#4B5563", # Neutral Charcoal
+]
+chartSequentialColors = [
+  "#F2F7F8",
+  "#E6F0F2",
+  "#C3DCE1",
+  "#92BFC9",
+  "#76AEB9",
+  "#5C9BA9",
+  "#327A8A",
+  "#1E5F6E",
+  "#0F4552",
+  "#092D36",
+]
+chartDivergingColors = [
+  "#C2410C",
+  "#D76332",
+  "#E58B63",
+  "#F1B99E",
+  "#E8E4DC",
+  "#B9D5DB",
+  "#9EC4CD",
+  "#73AAB6",
+  "#4E90A0",
+  "#0F5C6E",
+]
+
+[theme.light]
+primaryColor = "#0F5C6E"
+backgroundColor = "#F7F5F0"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1A1D21"
+borderColor = "#DDD8CE"
+dataframeHeaderBackgroundColor = "#EFECE5"
+dataframeHeaderTextColor = "#1A1D21"
+dataframeBorderColor = "#DDD8CE"
+linkColor = "#0F5C6E"
+linkUnderline = true
+
+[theme.light.sidebar]
+backgroundColor = "#EFECE5"
+secondaryBackgroundColor = "#F7F5F0"
+borderColor = "#D4CEC2"
+
+[theme.dark]
+primaryColor = "#5BB4C6"
+backgroundColor = "#111518"
+secondaryBackgroundColor = "#1A2025"
+textColor = "#ECEAE4"
+borderColor = "#2D363F"
+dataframeHeaderBackgroundColor = "#232B32"
+dataframeHeaderTextColor = "#ECEAE4"
+dataframeBorderColor = "#2D363F"
+linkColor = "#5BB4C6"
+linkUnderline = true
+chartCategoricalColors = [
+  "#5BB4C6",
+  "#F08C5B",
+  "#8FAADC",
+  "#E3A857",
+  "#6CC296",
+  "#D79AB3",
+  "#A5AEB8",
+]
+
+[theme.dark.sidebar]
+backgroundColor = "#0D1013"
+secondaryBackgroundColor = "#161B20"
+borderColor = "#262E36"
