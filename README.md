@@ -19,4 +19,4 @@ The results describe chart appearances. The source provides ranks and a populari
 - [Research paper](output/pdf/research-paper.pdf)
 - [Executive summary](output/pdf/executive-summary.pdf)
 
-The analysis uses a separately supplied playlist CSV. Set `PLAYLIST_DATA_PATH` to point the dashboard at your copy.
+The dashboard opens with the included Atlantic United States playlist dataset. The export contains 27,800 chart records with song and artist credits, rankings, popularity scores, and release attributes.
