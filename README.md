@@ -4,7 +4,7 @@ An interactive Streamlit dashboard and research project about how tracks move th
 
 ## Dashboard
 
-Explore the playlist timeline, individual song histories, artist rankings, popularity scores, and content comparisons. Filter by date, artist, song, rank range, or album type.
+[Open the live dashboard](https://us-top-50-playlist-analysis.streamlit.app/) to explore the playlist timeline, song histories, artist rankings, popularity scores, and content comparisons. Filter by date, artist, song, rank range, or album type.
 
 ## Findings
 
